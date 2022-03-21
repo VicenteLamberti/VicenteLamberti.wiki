@@ -5,13 +5,13 @@
 
 Servelets
 
--Criacao projeto web dynamic
--dentro de webapp ( antigo webcontent) consigo colocar os html
--servlet é o servidorzinho, tomcat é servidorzao 
--classe que vai ser um servlet, deve herdar de HttpServlet, e deve sobreescrever o método service(httpserveletrequest/response)
--classe que vai ser o servlet teve ter a anotacao @WebServlet("urlPatterns" = "/qqcoisa")
--precisamos de um PrintWriter out = resp.getWriter();
--com o out conseguimos escrever o nosso html 
+-Criação projeto web dynamic;
+-Dentrode de webapp (antigo webcontent) consigo colocar os htmls;
+-Servlet é o "servidorzinho", tomcat é servidorzão;
+-Classe que vai ser um servlet deve herdar de HttpServlet, e deve sobreescrever o método service(httpserveletrequest/response)
+-Classe que vai ser o servlet tem que ter a anotacao @WebServlet("urlPatterns" = "/qualquernome")
+-Precisamos de um PrintWriter out = resp.getWriter();
+-Com o out conseguimos escrever o nosso html;
 out.println("<html>");
 		out.println("<body>");
 		out.println("oi");
@@ -19,16 +19,16 @@ out.println("<html>");
 		out.println("<html>");
 
 
--Form method post/get
--button / input submit  
--Para o servlet aceitar só post, trocar o metodo service para doPost
+-Form method post/get;
+-button / input submit;
+-Para o servlet aceitar só post, trocar o método service para doPost;
 
--Simulando um Banco, criar uma classe com atributo statico de lista
--Dentro da classe banco criar um static{aqui colocar os objetos na lista} porque quando a VM subir ja executa esse metodo
+-Simulando um banco, criar uma classe com atributo static de lista;
+-Dentro da classe banco criar um static {aqui colocar os objetos na lista} porque quando a VM subir já executa esse método;
 
--Criacao JSP tag <% codigo aqui dentro%>
--Agora não é mais necessário escrever html no servlet
--Para chamar o jsp no servlet usa o request.getRequestDispatcher, para despachar essa requisicao para frente
+-Criação JSP tag <% codigo aqui dentro%>;
+-Agora não é mais necessário escrever html no servlet;
+-Para chamar o JSP no servlet usa o request.getRequestDispatcher, para despachar essa requisição para frente;
 -Para passar informacoes para o jsp	request.setAttribute("apelidoEmpresa", empresa.getNome() );
 -o Objeto que é retornado, usa o metodo forward, passando o proprio request e response
 
