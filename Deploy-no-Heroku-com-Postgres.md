@@ -21,6 +21,8 @@ Depois ir em advanced -> Db restriction repetir o Maintenance Database -> d7j2cj
 
 -----------------------------------
 Quando for dar o push no heroku, precisou usar o git subtree push --prefix backend heroku main, porque estava na subpasta
+ISSO AQUI FOI NO DS MOVIE
+
 
 
 
