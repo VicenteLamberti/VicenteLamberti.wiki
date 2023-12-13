@@ -40,3 +40,4 @@ Teste de API
 --------------------------
 Teste de E2E 
 - Replicar Teste de Use Case IT 
+- Não utilizar o given do MockDsl para criar registros necessários
