@@ -13,14 +13,18 @@ Teste de Use Case
 	- Mock de retorno de gateway Boolean, testar true e false
 	- Mock de retorno de gateway Optional, testar empty e não,
 	- Mock de retorno de gateway List, testar empty e não,
+	- Mock de retorno de gateway Pagination, testar empty e não, não precisa simular ASC, sort by, terms, porque não faz sentido simular todos retornos, porque se mudarem algo o teste não vai quebrar, só criar todos os cenários se for pra replicar no IT
 	- Mock de retorno de gateway List, que tem if no tamanho, testar todos os cenários
 	- Mock de retorno de gateway de exception, testar uma vez só. Exemplo: When gateway call, do throw exception
-
-
-
 --------------------------
 Teste de Use Case IT
 - Replicar Teste de Use Case
+- Teste de paginação deve conter todos os cenários, já que no Teste de Use Case, não foi contemplado todos
+        - Paginação
+        - Sort
+        - Direction
+        - Search
+        - Total paginação e total de items
 - Testar todos os casos de exception.
 	- Not found, domain exception, notification exception
 
