@@ -1,0 +1,1 @@
+- criando app : npx react-native init orgsHooks(nome projeto) -- version 0.65.1
