@@ -47,3 +47,4 @@ Teste de API
 Teste de E2E 
 - Replicar Teste de Use Case IT 
 - Não utilizar o given do MockDsl para criar registros necessários
+- Retorno do MockDSL, deve ser o ResultMatchers, porque se eu precisar transformar em objeto é fácil, e quando for erro é mais fácil para pegar o JSONPATH
